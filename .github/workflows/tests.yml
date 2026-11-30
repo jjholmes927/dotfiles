@@ -33,6 +33,7 @@ jobs:
           - { dir: tests, module: sync_mcps_test }
           - { dir: kandev, module: test_secret }
           - { dir: kandev, module: test_install_linux }
+          - { dir: tests, module: always_on_test }
     name: ${{ matrix.suite.dir }}/${{ matrix.suite.module }}
     steps:
       - uses: actions/checkout@v4
