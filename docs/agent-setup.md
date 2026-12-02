@@ -18,7 +18,6 @@ Snapshot: 22 September 2026, updated after merging the portability release and r
 |---|---|---|---|
 | Beam / team | [wearebeam/beam-claude-skills][beam]: team and product workflows | 1.26.0, `467c8048983b48b908b2f57e10a1d22b741af75f` | Claude plugin; OpenCode imports skills and prefixes commands with `beam-`; Codex has the complete Socratic interview and review source adapters |
 | Personal / Joel | [jjholmes927/jjholmes927-claude-skills][personal]: personal delivery and working methods | 2.20.2, published `e98165d0323d` | Claude plugin; OpenCode adapters; seven complete Codex adapters, plus separate older ports |
-| Superpowers / upstream | [obra/superpowers][superpowers], distributed by [obra/superpowers-marketplace][superpowers-marketplace]: planning, debugging, testing and review methods | 7.0.2, `22f0b463e7a5e579904dd6211a520321035526f7` | Claude plugin; OpenCode loads upstream `.opencode/plugins/superpowers.js`; no dedicated Codex installation observed |
 | Claude official / upstream | [anthropics/claude-plugins-official][claude-official]: `claude-md-management`, `ruby-lsp`, `linear`, `frontend-design` | First two 1.0.0; latter two `c447c3207a42` | Claude plugins; OpenCode imports `revise-claude-md`, `claude-md-improver`, `frontend-design`; Claude hooks/LSP registration are not imported |
 | Dotfiles / Joel | [This repository][dotfiles]: [Claude](../claude/README.md), [Codex](../codex/README.md), [OpenCode](../opencode/README.md), local helpers and compatibility rules | Record the checked-out Git revision when installing | Harness installers, shared [MCP definitions](../claude/mcp-servers.json); authentication and model selections stay machine-local |
 | Kandev / application + local configuration | [Setup](kandev-setup.md), [configure.py](../kandev/configure.py), [config example](../kandev/kandev-fleet.example.json): intake, workspaces, profiles and task state | Current local settings/API are authoritative; the script still configures a Claude-specific watch profile | Kandev selects an installed harness; it does not itself supply all that harness's skills |
@@ -33,7 +32,7 @@ Snapshot: 22 September 2026, updated after merging the portability release and r
 | Codex Beam workflows | `~/.codex/skills/{socratic-codebase-interview,review-pr}`; `~/.codex/beam-migration.json` records source/version/hash | `python3 codex/sync-workflow.py --package beam`; imports Socratic interview and review-pr from the enabled Beam user plugin |
 | Cursor shared workflows | Nine personal/Beam adapters in `~/.cursor/skills/`; separate `workflow-migration.json` and `beam-migration.json` | [Cursor installer](../cursor/README.md): `python3 cursor/install.py`, then `python3 cursor/install.py --package beam --if-installed`; restart the session |
 | Codex remaining personal skills | Symlinks from `~/.codex/skills/` into [codex/skills](../codex/skills) | [Codex bootstrap](../codex/README.md); these separate ports need reconciliation before replacement |
-| OpenCode | `~/.config/opencode/{commands,skills}`, `migration.json`, configured upstream Superpowers plugin path | [Full install and doctor](../opencode/README.md), or `python3 opencode/install.py --workflow-only` for just the personal package |
+| OpenCode | `~/.config/opencode/{commands,skills}`, `migration.json` | [Full install and doctor](../opencode/README.md), or `python3 opencode/install.py --workflow-only` for just the personal package |
 | Kandev | `~/.config/kandev-fleet.json`, local Kandev settings/API and task records | [Kandev setup](kandev-setup.md); preview current settings before applying its mutating installer/configurer |
 | Other host-managed sources | `~/.codex/plugins/cache/`, Codex system skills, `~/.claude/skills/synced/`; shared discovery directories such as `~/.agents/skills/` when present | Inspect the host's resolved catalog; a cached directory alone does not establish an enabled skill |
 
@@ -49,7 +48,6 @@ Start from a deliberate dotfiles revision and the package identities above. Comm
    |---|---|
    | `https://github.com/wearebeam/beam-claude-skills.git` | `beam-claude-skills@beam-claude-skills` |
    | `jjholmes927/jjholmes927-claude-skills` | `joel-workflow@jjholmes927-claude-skills` |
-   | `obra/superpowers-marketplace` | `superpowers@superpowers-marketplace` |
    | `anthropics/claude-plugins-official` | `<name>@claude-plugins-official`, using one of the four observed names above |
 
    Use `claude plugin marketplace add <source>` then `claude plugin install <plugin-id> --scope user`. For a future unpublished personal release, the [local snapshot installer](../codex/README.md#shared-delivery-workflow) can install a committed checkout; this intentionally pauses upstream updates until the marketplace is switched back.
@@ -71,7 +69,7 @@ The owner below is the chosen maintenance home. It does not imply original autho
 | `newspaper` | Personal plugin is canonical | [Dotfiles command](../claude/commands/newspaper.md) is a legacy duplicate, pending caller audit/removal. OpenCode already prefers the personal command; Claude selection must be explicit |
 | `context-check`, `handoff`, `log-error`, `second-brain` | Dotfiles owns the current local utilities; shared wording can later move to the personal package | Claude commands and Codex ports remain separate, with OpenCode importing them. No equivalence claim until compared |
 | `save-permissions`, `style`, `simplify` | Harness-specific behaviour belongs in dotfiles adapters | Transcript formats, permission stores, style settings and available review tools differ. OpenCode's native versions deliberately override imported names |
-| Superpowers methods | Upstream remains canonical | Reference upstream planning/debugging/review skills; any deliberate fork records the upstream revision and reason instead of becoming an anonymous copy |
+| Superpowers methods | Removed on 2 Dec 2026 | The personal package owns these: test-first in `writing-good-tests`, root cause in `investigate`, planning in `e2e`, verification in `verify`, review in `good-code-review` |
 | Fleet / `orchestrating-lanes` | Historical tooling, outside the portability work | Kandev replaces that orchestration; no fleet rewrite or removal is implied by this map |
 
 No copies are deleted by this documentation change. A same-name entry is not sufficient evidence that the chosen source is loaded: inspect the adapter manifest or explicitly load the owning package.
@@ -220,8 +218,6 @@ Guides and evidence consulted: dotfiles installer code and harness READMEs; curr
 
 [beam]: https://github.com/wearebeam/beam-claude-skills/tree/467c8048983b48b908b2f57e10a1d22b741af75f
 [personal]: https://github.com/jjholmes927/jjholmes927-claude-skills
-[superpowers]: https://github.com/obra/superpowers/tree/d884ae04edebef577e82ff7c4e143debd0bbec99
-[superpowers-marketplace]: https://github.com/obra/superpowers-marketplace
 [claude-official]: https://github.com/anthropics/claude-plugins-official
 [dotfiles]: https://github.com/jjholmes927/dotfiles
 [socratic-addition]: https://github.com/wearebeam/beam-claude-skills/commit/467c8048983b48b908b2f57e10a1d22b741af75f

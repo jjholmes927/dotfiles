@@ -6,7 +6,7 @@ These compatibility rules apply to every imported skill and command:
 - `TodoWrite` means `todowrite`; `AskUserQuestion` means `question`.
 - `Read`, `Write`, `Edit`, `Glob`, `Grep`, and `Bash` mean the equivalent native tools.
 - `Skill` means `skill`. Resolve plugin-qualified names such as
-  `superpowers:brainstorming` against the available skills by their final name.
+  `joel-workflow:ship` against the available skills by their final name.
 - For `/command` dependencies, read the installed command Markdown and execute
   its workflow with the supplied arguments; slash commands are not shell programs.
 - `ToolSearch` and `mcp__...` identifiers refer to capabilities. Find the matching

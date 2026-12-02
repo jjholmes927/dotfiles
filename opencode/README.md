@@ -37,7 +37,6 @@ checkout. Refresh the plugin first, then refresh the adapters.
 | Dotfiles commands and joel-workflow commands | Native slash-command adapters |
 | Codex skills and enabled Claude plugin skills | Native skill adapters |
 | Beam commands | `/beam-...` commands to avoid collisions with personal workflows |
-| Superpowers' bundled OpenCode adapter | Native plugin, including skill discovery and bootstrap |
 | `claude/mcp-servers.json` | OpenCode MCP entries |
 | `opencode/plugins/notifications.js` | tmux bell on idle, permission, or question events |
 
@@ -77,7 +76,7 @@ overrides, including disabled entries.
 The installer merges defaults into `~/.config/opencode/opencode.json`, preserving
 existing settings, provider configuration, model choices, MCP overrides, and
 permissions. `opencode.jsonc` is left intact and can override the JSON settings.
-The default instructions and Superpowers adapter are added on first install;
+The default instructions are added on first install;
 the chosen response style is preserved on subsequent installs.
 
 Changed destination files are backed up under

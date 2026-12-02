@@ -32,7 +32,6 @@ def main():
     absent = expected - commands
     print(f"OpenCode resolved {len(commands)} commands and {len(names)} skills")
     print("Core commands: " + ("OK" if not absent else "MISSING " + ", ".join(sorted(absent))))
-    print("Superpowers: " + ("OK" if "brainstorming" in names else "not discovered"))
     print("MCP definitions: " + ", ".join(sorted(config.get("mcp", {}))))
     print("Instruction files: " + str(len(config.get("instructions", []))))
     for path in config.get("instructions", []):
