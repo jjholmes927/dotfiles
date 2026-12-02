@@ -139,7 +139,6 @@
   },
   "otelHeadersHelper": "~/.claude/hooks/otel-headers.sh",
   "enabledPlugins": {
-    "superpowers@superpowers-marketplace": true,
     "joel-workflow@jjholmes927-claude-skills": true,
     "beam-claude-skills@beam-claude-skills": true,
     "claude-md-management@claude-plugins-official": true,
@@ -162,12 +161,6 @@
         "repo": "jjholmes927/jjholmes927-claude-skills"
       },
       "autoUpdate": true
-    },
-    "superpowers-marketplace": {
-      "source": {
-        "source": "github",
-        "repo": "obra/superpowers-marketplace"
-      }
     }
   },
   "outputStyle": "Attention-kind",

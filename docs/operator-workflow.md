@@ -48,8 +48,8 @@ Sources and exact package paths are in the [setup inventory](agent-setup.md#comp
 | Stages | Existing entry points and dependencies |
 |---|---|
 | Intake/workspace | [Kandev watch/configuration](kandev-setup.md), repository setup adapter and personal `pick-up-linear-ticket`; ad-hoc work needs no invented ticket |
-| Plan/approve | Personal `e2e`; Superpowers brainstorming/writing-plans; Codex plan-audit wrapper; Kandev plan/question tools where available |
-| Implement/review | Personal `e2e` and its Codex wrapper; Superpowers review conventions; `codex-collab` for an explicitly selected extra opinion; team `review-pr` where applicable |
+| Plan/approve | Personal `e2e`; Codex plan-audit wrapper; Kandev plan/question tools where available |
+| Implement/review | Personal `e2e`, `making-changes` and its Codex wrapper; `good-code-review`; `codex-collab` for an explicitly selected extra opinion; team `review-pr` where applicable |
 | Verify/ship | Personal `verify`, `verify-ui`, `ship`, `writing-pr-descriptions`; GitHub CLI, agent-browser and project runtime/evidence tools |
 | Release/production | [release-check](../claude/commands/release-check.md) and repository release guides; Beam alert/Sentry/Interpret skills when that product context applies; `newspaper` drafts communications |
 | Closure/learning | Kandev/task records; dotfiles handoff/log-error and personal dev-workflow-iterate where useful |
