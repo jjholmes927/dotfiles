@@ -151,8 +151,6 @@ def install(home, target):
     native_plugins = []
     notes = []
     for path in sorted((ROOT.parent / "claude/commands").glob("*.md")):
-        if path.name.startswith("review-") and path.name != "review-pr.md":
-            notes.append(f"/{path.stem}: requires code-reviewer MCP, absent from the shared server list")
         sources[path.stem] = (path, None)
     for path in sorted((ROOT.parent / "codex/skills").glob("*/SKILL.md")):
         skill_sources[path.parent.name] = (path, None)
