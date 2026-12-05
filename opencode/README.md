@@ -108,9 +108,6 @@ the existing `opencode.jsonc`.
 - GitHub comment/review commands and `gh api` request permission. These native
   command patterns are not a full shell parser or an exact recreation of the
   Claude pre-tool hook; the global instructions also preserve message approval.
-- Old `/review-*-openai` and `/review-*-gemini` commands still require their
-  `code-reviewer` MCP and requested models. Use `/review-pr` for the configured
-  agent's review, or configure that MCP before using those older commands.
 - `/e2e` selects direct/native/Codex execution explicitly; the Codex routes and
   `/codex-collab` require authenticated Codex and an explicit model selection.
   Native delegation requires authorization. `/e2e --dry-run` is read-only.
