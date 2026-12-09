@@ -47,7 +47,7 @@ private Beam content into this dotfiles repository. Source directories must
 remain available; rerun the installer after plugin updates or moving dotfiles.
 
 Personal plugin commands take precedence over dotfiles command copies. The
-native `style`, `save-permissions`, and `simplify` adapters take precedence over
+native `style` and `save-permissions` adapters take precedence over
 imported versions. Matching commands also supply the corresponding skill so
 `ship` does not accidentally invoke the older Codex implementation.
 
