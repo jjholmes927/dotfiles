@@ -30,7 +30,7 @@ describes the current Kandev workflow; Fleet notes are historical.
 | `/save-permissions` | Scan recent sessions and save missing Bash permission patterns to `.claude/settings.local.json` |
 | `/second-brain` | Process second brain inbox and run vault commands |
 
-Workflow commands (`/ship`, `/review-pr`, `/verify-ui`, `/pick-up-linear-ticket`, `/brag-doc`, `/skill-reviewer`) live in the `joel-workflow` plugin from the [jjholmes927-claude-skills](https://github.com/jjholmes927/jjholmes927-claude-skills) marketplace, registered via `settings.json`.
+Workflow commands (`/ship`, `/review-pr`, `/verify-ui`, `/pick-up-linear-ticket`, `/skill-reviewer`) live in the `joel-workflow` plugin from the [jjholmes927-claude-skills](https://github.com/jjholmes927/jjholmes927-claude-skills) marketplace, registered via `settings.json`.
 
 ## Setup on a new machine
 
