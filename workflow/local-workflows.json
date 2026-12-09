@@ -12,6 +12,5 @@
   "codex/skills/save-permissions/SKILL.md": "Reads Codex shell approvals and writes Codex prefix-rule files.",
   "codex/skills/second-brain/SKILL.md": "Legacy independent Codex vault port; reconcile before sharing.",
   "opencode/skills/save-permissions/SKILL.md": "Reads OpenCode-specific tool permissions and configuration.",
-  "opencode/skills/simplify/SKILL.md": "Uses OpenCode-native review tools and permission boundaries.",
   "opencode/skills/style/SKILL.md": "Selects OpenCode-specific style settings."
 }

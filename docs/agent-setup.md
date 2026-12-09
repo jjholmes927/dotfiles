@@ -68,7 +68,7 @@ The owner below is the chosen maintenance home. It does not imply original autho
 | `skill-reviewer` | Personal owns the reusable review method for Joel's workflow; Beam keeps its team entry | Both source commands and the Codex port still differ. Reconcile their criteria before generating the Codex adapter; keep harness-specific authoring guidance in adapters |
 | `newspaper` | Personal plugin is canonical | [Dotfiles command](../claude/commands/newspaper.md) is a legacy duplicate, pending caller audit/removal. OpenCode already prefers the personal command; Claude selection must be explicit |
 | `context-check`, `handoff`, `log-error`, `second-brain` | Dotfiles owns the current local utilities; shared wording can later move to the personal package | Claude commands and Codex ports remain separate, with OpenCode importing them. No equivalence claim until compared |
-| `save-permissions`, `style`, `simplify` | Harness-specific behaviour belongs in dotfiles adapters | Transcript formats, permission stores, style settings and available review tools differ. OpenCode's native versions deliberately override imported names |
+| `save-permissions`, `style` | Harness-specific behaviour belongs in dotfiles adapters | Transcript formats, permission stores and style settings differ. OpenCode's native versions deliberately override imported names |
 | Superpowers methods | Removed on 2 Dec 2026 | The personal package owns these: test-first in `writing-good-tests`, root cause in `investigate`, planning in `e2e`, verification in `verify`, review in `good-code-review` |
 | Fleet / `orchestrating-lanes` | Historical tooling, outside the portability work | Kandev replaces that orchestration; no fleet rewrite or removal is implied by this map |
 
