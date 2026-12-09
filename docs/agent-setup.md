@@ -87,7 +87,7 @@ compatibility instructions. The [Cursor guide](../cursor/README.md) owns its set
 
 Relative paths are resolved inside the linked package at its observed revision: a skill is `skills/<name>/SKILL.md`; a command is `commands/<name>.md`. The provenance column records the first addition visible in the relevant repository, not a claim of original invention. `J:<commit>` is an addition committed by Joel Holmes in the non-shallow personal history. `B?` means Beam's shallow local history cannot establish origin. `JS` is the GitHub-confirmed Socratic addition described below; `R` is the restored investigate source.
 
-### Beam — 5 skills and 8 commands
+### Beam — 5 skills and 7 commands
 
 | Kind / name | Purpose and portability dependencies | Codex | OpenCode | Provenance |
 |---|---|---|---|---|
@@ -96,7 +96,6 @@ Relative paths are resolved inside the linked package at its observed revision: 
 | Skill `investigate-alert` | Triage incidents; Beam runbooks, Honeycomb/incident context and product ownership | Missing | `/investigate-alert` + skill | B? |
 | Skill `sentry-triage` | Review production exceptions; Sentry access, project identifiers and triage policy | Missing | `/sentry-triage` + skill | B? |
 | Skill `socratic-codebase-interview` | Test understanding against source, one question at a time; repository reading and host question tool | Shared (Beam) | `/socratic-codebase-interview` + skill | JS |
-| Command `brag-doc` | Summarize contributions; GitHub identity, repositories and output destination | Missing | `/beam-brag-doc` | B? |
 | Command `commit-archaeology` | Trace change rationale; Git history, PRs and linked tickets | Missing | `/beam-commit-archaeology` | B? |
 | Command `get-it-looking-nice` | Run format/lint/type checks; repository tooling | Missing | `/beam-get-it-looking-nice` | B? |
 | Command `pick-up-linear-ticket` | Claim and contextualize work; Linear/project access and state conventions | Separate personal port | `/beam-pick-up-linear-ticket` | B? |
