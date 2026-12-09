@@ -63,7 +63,7 @@ The owner below is the chosen maintenance home. It does not imply original autho
 | Overlap | Ownership decision | Current state and reconciliation still needed |
 |---|---|---|
 | `ship`, `verify-ui` | Personal versions define Joel's delivery workflow; Beam versions remain explicit team variants | Shared personal adapters now serve Codex and unprefixed OpenCode commands; `/beam-ship` and `/beam-verify-ui` remain distinct. Use explicit plugin/variant selection in Claude. Do not merge their bodies silently |
-| `brag-doc`, `pick-up-linear-ticket` | Personal is the default for Joel's workflow; Beam retains a separately named team entry | Codex has independent ports. Replace those with shared adapters after verifying dependencies and behaviour; retain team variants until their callers are audited |
+| `pick-up-linear-ticket` | Personal is the default for Joel's workflow; Beam retains a separately named team entry | Codex has an independent port. Replace it with a shared adapter after verifying dependencies and behaviour; retain team variants until their callers are audited |
 | `review-pr` | Beam owns the existing team review; personal remains a pointer to it | The personal command requires Beam access. Codex now imports Beam's complete review source with native-tool, sequential-lens and publication-permission compatibility. A personal-only reviewer must be explicitly extracted/adapted before relying on it without Beam |
 | `skill-reviewer` | Personal owns the reusable review method for Joel's workflow; Beam keeps its team entry | Both source commands and the Codex port still differ. Reconcile their criteria before generating the Codex adapter; keep harness-specific authoring guidance in adapters |
 | `newspaper` | Personal plugin is canonical | [Dotfiles command](../claude/commands/newspaper.md) is a legacy duplicate, pending caller audit/removal. OpenCode already prefers the personal command; Claude selection must be explicit |
@@ -96,7 +96,7 @@ Relative paths are resolved inside the linked package at its observed revision: 
 | Skill `investigate-alert` | Triage incidents; Beam runbooks, Honeycomb/incident context and product ownership | Missing | `/investigate-alert` + skill | B? |
 | Skill `sentry-triage` | Review production exceptions; Sentry access, project identifiers and triage policy | Missing | `/sentry-triage` + skill | B? |
 | Skill `socratic-codebase-interview` | Test understanding against source, one question at a time; repository reading and host question tool | Shared (Beam) | `/socratic-codebase-interview` + skill | JS |
-| Command `brag-doc` | Summarize contributions; GitHub identity, repositories and output destination | Separate personal port | `/beam-brag-doc` | B? |
+| Command `brag-doc` | Summarize contributions; GitHub identity, repositories and output destination | Missing | `/beam-brag-doc` | B? |
 | Command `commit-archaeology` | Trace change rationale; Git history, PRs and linked tickets | Missing | `/beam-commit-archaeology` | B? |
 | Command `get-it-looking-nice` | Run format/lint/type checks; repository tooling | Missing | `/beam-get-it-looking-nice` | B? |
 | Command `pick-up-linear-ticket` | Claim and contextualize work; Linear/project access and state conventions | Separate personal port | `/beam-pick-up-linear-ticket` | B? |
@@ -119,7 +119,6 @@ Relative paths are resolved inside the linked package at its observed revision: 
 | Skill `writing-good-tests` | Rules for unit, component and browser tests; the repository's guide and CI test rules win | Shared | `/writing-good-tests` + skill | J:`17fc2ea` |
 | Skill `good-code` | Ranked good-code principles with write-time rules and review questions; loaded by trigger | Shared | `/good-code` + skill | J:`e6252c9` |
 | Skill `making-changes` | The loop for every non-research change; good-code, writing-good-tests, verify, quality signals and the workflow ledger | Shared | `/making-changes` + skill | J:`a756ef3` |
-| Command `brag-doc` | Contribution summary; GitHub activity and output destination | Separate | `/brag-doc` + skill | J:`947eb74` |
 | Command `brief` | Daily actions/decisions brief; available personal information sources | Missing | `/brief` | J:`63c2e22` |
 | Command `newspaper` | Rewrite a draft as headline/impact/detail; no sending implied | Missing | `/newspaper` | J:`459f1b2` |
 | Command `pick-up-linear-ticket` | Claim/contextualize work; Linear, repository and plan workflow | Separate | `/pick-up-linear-ticket` + skill | J:`947eb74` |
@@ -144,7 +143,7 @@ Codex additionally has the five dotfiles utilities listed in the ownership table
 | Tunnel swap | No personal entry | Preserve the bundled script and configure personal account, tunnel and local targets |
 | Team PR review | Personal pointer plus separate Codex reviewer | Choose a standalone review contract, replace Beam-only assumptions and verify behaviour before removing Beam access |
 | Interpret/alert/Sentry investigation | Generic personal `investigate` covers process, not Beam diagnostics | Separate investigation method from product records, runbooks, telemetry projects and access |
-| Ship, UI verification, ticket intake, brag docs, skill review | Personal variants already exist | Keep the selected personal source; audit remaining Beam dependencies and independent ports instead of copying again |
+| Ship, UI verification, ticket intake, skill review | Personal variants already exist | Keep the selected personal source; audit remaining Beam dependencies and independent ports instead of copying again |
 
 When a copy or extraction is actually made, add a record here with: original repository/path/revision and author evidence; destination repository/path/revision; upstream link; why it diverged; remaining dependencies; and maintenance policy (follow upstream or independent fork). Distinguish an adapter that still needs Beam source access from a standalone personal copy. Record unknown provenance explicitly; never infer that everything in a personal repository originated there.
 
