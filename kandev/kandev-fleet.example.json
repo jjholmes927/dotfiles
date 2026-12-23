@@ -2,7 +2,7 @@
   "workspace": "Default Workspace",
   "workflow": "Development",
   "executor": "worktree",
-  "claude_acp_version": "0.70.0",
+  "claude_acp_version": "0.109.0",
   "claude_profile": {
     "auto_approve": true,
     "model": "fable[1m]"

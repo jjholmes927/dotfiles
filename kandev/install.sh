@@ -33,7 +33,7 @@ if [ ! -f "$conf" ]; then
   exit 0
 fi
 
-acp_version=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1])).get("claude_acp_version","0.70.0"))' "$conf")
+acp_version=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1])).get("claude_acp_version","0.109.0"))' "$conf")
 say "warming npm cache for @agentclientprotocol/claude-agent-acp@$acp_version"
 printf '%s\n' '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":1,"clientCapabilities":{}}}' \
   | npx --yes --prefer-online "@agentclientprotocol/claude-agent-acp@$acp_version" 2>/dev/null | head -c 200 | grep -q protocolVersion \
