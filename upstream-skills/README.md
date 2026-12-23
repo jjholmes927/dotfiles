@@ -20,8 +20,8 @@
 |---|---|---|
 | `grill-me` | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/productivity/grill-me), trigger only: `/grill-me` loads `grilling` | MIT |
 | `grilling` | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/productivity/grilling), the interview itself ([guide](https://www.aihero.dev/skills-grill-me)) | MIT |
-| `ponytail` | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail/tree/v5.2.0/skills/ponytail), pinned `v5.2.0`. Write-the-least-code mode, loaded by `/e2e` while building. Skills only, none of its hooks | MIT |
-| `ponytail-review` | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail/tree/v5.2.0/skills/ponytail-review), pinned `v5.2.0`. Review lens used in `/e2e` branch review | MIT |
+| `ponytail` | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail/tree/v5.4.0/skills/ponytail), pinned `v5.4.0`. Write-the-least-code mode, loaded by `/e2e` while building. Skills only, none of its hooks | MIT |
+| `ponytail-review` | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail/tree/v5.4.0/skills/ponytail-review), pinned `v5.4.0`. Review lens used in `/e2e` branch review | MIT |
 
 ## Tools
 
